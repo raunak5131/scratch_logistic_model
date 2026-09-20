@@ -259,10 +259,7 @@ The project generates several visualizations for analyzing model behavior.
 Tracks the Binary Cross-Entropy loss during training of the scratch Logistic Regression implementation.
 
 Generated file:
-
-```text
 (loss_curve.png)
-```
 
 ### Model Accuracy Comparison
 
