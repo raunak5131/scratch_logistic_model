@@ -276,7 +276,7 @@ Compares the classification performance of the models across different probabili
 Generated file:
 
 ```text
-![ROC Curves]roc_curves.png
+![ROC Curves](roc_curves.png)
 ```
 
 ---
