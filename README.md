@@ -259,6 +259,7 @@ The project generates several visualizations for analyzing model behavior.
 Tracks the Binary Cross-Entropy loss during training of the scratch Logistic Regression implementation.
 
 Generated file:
+
 ![Loss Curve](loss_curve.png)
 
 ### Model Accuracy Comparison
@@ -266,7 +267,8 @@ Generated file:
 Compares the performance of the different models.
 
 Generated file:
-![Model Comparison]model_comparison_accuracy.png
+
+![Model Comparison](model_comparison_accuracy.png)
 
 
 ### ROC Curves
@@ -275,9 +277,8 @@ Compares the classification performance of the models across different probabili
 
 Generated file:
 
-```text
 ![ROC Curves](roc_curves.png)
-```
+
 
 ---
 
@@ -478,11 +479,3 @@ Possible extensions include:
 * Comparing additional ensemble methods.
 * Deploying the final model as a lightweight web application.
 
----
-
-## 👨‍💻 Author
-
-**Raunak Vernekar**
-
-B.Tech Mechanical Engineering
-Indian Institute of Technology Hyderabad
