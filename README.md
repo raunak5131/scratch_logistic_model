@@ -266,10 +266,8 @@ Generated file:
 Compares the performance of the different models.
 
 Generated file:
+![Model Comparison]model_comparison_accuracy.png
 
-```text
-model_comparison_accuracy.png
-```
 
 ### ROC Curves
 
@@ -278,7 +276,7 @@ Compares the classification performance of the models across different probabili
 Generated file:
 
 ```text
-roc_curves.png
+![ROC Curves]roc_curves.png
 ```
 
 ---
