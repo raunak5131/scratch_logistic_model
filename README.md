@@ -261,7 +261,7 @@ Tracks the Binary Cross-Entropy loss during training of the scratch Logistic Reg
 Generated file:
 
 ```text
-loss_curve.png
+(loss_curve.png)
 ```
 
 ### Model Accuracy Comparison
